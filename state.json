@@ -1,26 +1,26 @@
 {
   "indices": {
     "Nifty 100": {
-      "zone": "NEUTRAL",
-      "extreme": null,
-      "since": null,
+      "zone": "OVERBOUGHT",
+      "extreme": 80.47955826808274,
+      "since": "2026-12-10",
       "ticker": "TV:NSE:CNX100",
-      "rsi": 79.77
+      "rsi": 80.48
     },
     "Nifty Next 50": {
       "zone": "NEUTRAL",
       "extreme": null,
       "since": null,
       "ticker": "TV:NSE:NIFTYJR",
-      "rsi": 72.53
+      "rsi": 71.04
     },
     "Nifty Midcap 100": {
       "zone": "NEUTRAL",
       "extreme": null,
       "since": null,
       "ticker": "TV:NSE:CNXMIDCAP",
-      "rsi": 71.48
+      "rsi": 70.2
     }
   },
-  "last_run": "2026-12-09T03:34:58+05:30"
+  "last_run": "2026-12-10T06:36:53+05:30"
 }
