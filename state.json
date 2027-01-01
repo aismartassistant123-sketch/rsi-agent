@@ -5,22 +5,22 @@
       "extreme": null,
       "since": null,
       "ticker": "TV:NSE:CNX100",
-      "rsi": 59.82
+      "rsi": 58.04
     },
     "Nifty Next 50": {
       "zone": "NEUTRAL",
       "extreme": null,
       "since": null,
       "ticker": "TV:NSE:NIFTYJR",
-      "rsi": 48.81
+      "rsi": 46.25
     },
     "Nifty Midcap 100": {
       "zone": "NEUTRAL",
       "extreme": null,
       "since": null,
       "ticker": "TV:NSE:CNXMIDCAP",
-      "rsi": 48.08
+      "rsi": 46.95
     }
   },
-  "last_run": "2026-12-31T23:43:30+05:30"
+  "last_run": "2027-01-02T00:02:38+05:30"
 }
